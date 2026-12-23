@@ -1,0 +1,10 @@
+name: ara3956
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Mindful Cart Scenarios — local scenario simulator for mindful spending with side-by-side comparison and charts (ARA 3956, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara3956:
+    main: src/main.cr
