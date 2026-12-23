@@ -1,0 +1,33 @@
+{
+ "n": 3956,
+ "name": "Mindful Cart Scenarios",
+ "function": "local scenario simulator for mindful spending with side-by-side comparison and charts",
+ "palette": "#93c5fd",
+ "layout": "dial",
+ "port": 39560,
+ "defaults": [
+  500.0,
+  250.0,
+  6.0,
+  1.0
+ ],
+ "result": [
+  3614.73,
+  3500.0,
+  114.73,
+  12.0
+ ],
+ "inputs": [
+  "Starting amount",
+  "Monthly contribution",
+  "Assumed annual rate (%)",
+  "Years in the scenario"
+ ],
+ "outputs": [
+  "Final amount in the scenario",
+  "Total contributed by you",
+  "Growth from the assumed rate",
+  "Months simulated"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><path d=\"M60 12 L74 46 L110 48 L82 70 L92 106 L60 86 L28 106 L38 70 L10 48 L46 46Z\" fill=\"#93c5fd\"/></svg>"
+}
